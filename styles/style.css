@@ -314,8 +314,8 @@
   }
 
   .project-card__image {
-  height: 330px;
-  aspect-ratio: auto;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
   .project-card__content {
